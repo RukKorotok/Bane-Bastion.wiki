@@ -3,6 +3,6 @@
 * [[Characters: Bane & Bastion]]
 
 ### Technical Docs
-* [[FalkonEngine Architecture]]
+* [[Fight System]]
 * [[AI and Pathfinding]]
 * [[Coding Standards]]
