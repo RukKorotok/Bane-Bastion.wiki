@@ -1,0 +1,1 @@
+Hover the mouse over enemies for Bane to attack. Manage the distance by moving Bastion with the WASD keys.
